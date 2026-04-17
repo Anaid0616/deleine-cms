@@ -2,12 +2,17 @@ import {defineType, defineField} from 'sanity'
 
 export default defineType({
   name: 'contactPage',
-  title: 'Kontaktsida',
+  title: 'Kontakt',
   type: 'document',
   fields: [
     defineField({
       name: 'title',
       title: 'Rubrik',
+      type: 'string',
+    }),
+    defineField({
+      name: 'pageIntro',
+      title: 'Intro',
       type: 'string',
     }),
     defineField({
@@ -24,6 +29,16 @@ export default defineType({
       name: 'phone',
       title: 'Telefon',
       type: 'string',
+    }),
+    defineField({
+      name: 'instagram',
+      title: 'Instagram URL',
+      type: 'url',
+    }),
+    defineField({
+      name: 'facebook',
+      title: 'Facebook URL',
+      type: 'url',
     }),
     defineField({
       name: 'mapUrl',

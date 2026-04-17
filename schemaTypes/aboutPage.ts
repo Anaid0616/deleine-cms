@@ -2,22 +2,22 @@ import {defineType, defineField} from 'sanity'
 
 export default defineType({
   name: 'aboutPage',
-  title: 'About page',
+  title: 'Om oss',
   type: 'document',
   fields: [
     defineField({
       name: 'title',
-      title: 'Page title',
+      title: 'Rubrik',
       type: 'string',
     }),
     defineField({
-      name: 'subtitle',
-      title: 'Page subtitle',
+      name: 'pageIntro',
+      title: 'Intro',
       type: 'string',
     }),
     defineField({
       name: 'sections',
-      title: 'Sections',
+      title: 'Sektioner',
       type: 'array',
       of: [{type: 'aboutSection'}],
     }),

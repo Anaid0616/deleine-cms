@@ -2,22 +2,22 @@ import {defineField, defineType} from 'sanity'
 
 export const servicesPage = defineType({
   name: 'servicesPage',
-  title: 'Services page',
+  title: 'Tjänster',
   type: 'document',
   fields: [
     defineField({
       name: 'title',
-      title: 'Page title',
+      title: 'Rubrik',
       type: 'string',
     }),
     defineField({
       name: 'pageIntro',
-      title: 'Page intro',
+      title: 'Intro',
       type: 'string',
     }),
     defineField({
       name: 'services',
-      title: 'Services',
+      title: 'Tjänster',
       type: 'array',
       of: [{type: 'serviceItem'}],
     }),

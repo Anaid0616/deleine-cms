@@ -2,7 +2,7 @@ import {defineType, defineField} from 'sanity'
 
 export default defineType({
   name: 'homePage',
-  title: 'Home page',
+  title: 'Startsida',
   type: 'document',
   fields: [
     defineField({
