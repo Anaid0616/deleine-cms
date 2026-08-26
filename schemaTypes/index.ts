@@ -4,6 +4,7 @@ import aboutSection from './aboutSection'
 import {servicesPage} from './servicesPage'
 import {serviceItem} from './serviceItem'
 import contactPage from './contactPage'
+import galleryPage from './galleryPage'
 
 export const schemaTypes = [
   homePage,
@@ -12,4 +13,5 @@ export const schemaTypes = [
   servicesPage,
   serviceItem,
   contactPage,
+  galleryPage,
 ]
